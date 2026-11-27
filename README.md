@@ -41,7 +41,7 @@ With a background in UI/UX design, I care about the details that make digital pr
 
 <br/>
 
-<a href="https://my-personal-protfoiio-t45z.vercel.app">
+<a href="[https://my-personal-protfoiio-t45z.vercel.app](https://portfolio-lly5.vercel.app/)">
 <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-000000?style=for-the-badge&logo=vercel&logoColor=FACC15" />
 </a>
 
