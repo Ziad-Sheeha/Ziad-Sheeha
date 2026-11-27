@@ -1,61 +1,47 @@
- 
-<div align="center">
+ <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:FFFDF5,100:FACC15&text=ZEYAD%20SHEEHA&fontColor=000000&fontSize=58&fontAlignY=43&desc=FRONTEND%20ENGINEER%20%7C%20ANGULAR%20SPECIALIST&descAlignY=67&descSize=15&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:FFFDF5,100:FACC15&text=ZEYAD%20SHEEHA&fontColor=000000&fontSize=60&fontAlignY=42&desc=ENGINEERING%20DIGITAL%20EXPERIENCES&descAlignY=66&descSize=17&animation=fadeIn" />
 
 <br/>
 
-<a href="https://my-personal-protfoio-t45z.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FACC15" />
-</a>
-<a href="https://www.linkedin.com/in/zeyad-sheeha">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FACC15" />
-</a>
-<a href="mailto:sheehaph@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FACC15" />
-</a>
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FACC15)](https://portfolio-lly5.vercel.app/)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FACC15)](https://www.linkedin.com/in/zeyad-sheeha)
+[![EMAIL](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FACC15)](mailto:sheehaph@gmail.com)
 
-<br/><br/>
+<br/>
 
-**I BUILD INTERFACES THAT ARE STRUCTURED, SCALABLE, AND BUILT TO LAST.**
+<sub>SOFTWARE ENGINEERING / FRONTEND / UI & UX</sub>
+
+### I DON'T JUST BUILD INTERFACES. I BUILD EXPERIENCES.
 
 </div>
 
 ---
 
-## 01 / PROFILE
-
 <table width="100%">
 <tr>
-<td width="65%" valign="middle">
+<td width="50%" valign="top">
 
-# HEY, I'M ZEYAD.
+## 01 / WHO I AM
 
-### FRONTEND ENGINEER / ANGULAR SPECIALIST
+# ZEYAD SHEEHA
 
-I'm a Frontend Developer with **3+ years of experience**, specializing in Angular and TypeScript.
+**Frontend Engineer** focused on Angular, TypeScript, and building scalable web applications.
 
-I build scalable frontend applications, develop reusable components, integrate REST APIs, and focus on performance and maintainable architecture.
-
-With a background in UI/UX design, I care about the details that make digital products both functional and intuitive.
-
-<br/>
-
-<a href="https://protfoiio-lly5.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-000000?style=for-the-badge&logo=vercel&logoColor=FACC15" />
-</a>
+I enjoy turning complex requirements into structured, intuitive, and maintainable digital products.
 
 </td>
 
-<td width="35%" align="center" valign="middle">
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Ziad-Sheeha/Ziad-Sheeha/main/profile.jpeg" width="260" alt="Zeyad Sheeha" />
+## 02 / CURRENT FOCUS
 
-<br/><br/>
-
-**CAIRO, EGYPT**
-
-<sub>FRONTEND DEVELOPMENT</sub>
+- Scalable frontend architecture
+- Angular & TypeScript
+- Reusable UI systems
+- API integration
+- Performance optimization
+- UI/UX & product thinking
 
 </td>
 </tr>
@@ -63,17 +49,17 @@ With a background in UI/UX design, I care about the details that make digital pr
 
 ---
 
-## 02 / TECHNICAL ARSENAL
+# 03 / TECH STACK
 
 <div align="center">
 
-### [ 01 ] FRONTEND ENGINEERING
+### FRONTEND
 
 <img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,html,css,sass,bootstrap&theme=light" />
 
 <br/><br/>
 
-### [ 02 ] TOOLS & ECOSYSTEM
+### TOOLS / OTHER TECHNOLOGIES
 
 <img src="https://skillicons.dev/icons?i=git,github,figma,react,nodejs,express,nestjs&theme=light" />
 
@@ -81,41 +67,41 @@ With a background in UI/UX design, I care about the details that make digital pr
 
 ---
 
-## 03 / SELECTED WORK
+# 04 / SELECTED PROJECTS
 
-<sub>APPLICATIONS / DIGITAL PRODUCTS / ENGINEERING</sub>
+<sub>SELECTED WORK / PRODUCT INTERFACES / WEB APPLICATIONS</sub>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 01 / Learning Management System
+## 01.
 
-<img src="https://img.shields.io/badge/EDUCATION-000000?style=flat-square&labelColor=FACC15&color=000000" />
+### Learning Management System
 
-A structured learning management solution focused on organizing educational content and learning workflows.
+<img src="https://img.shields.io/badge/EDTECH-000000?style=flat-square&labelColor=FACC15" />
 
-**FOCUS AREAS**
+A structured educational platform focused on managing learning content and educational workflows.
 
-- Learning content organization
+- Learning management
+- Structured content
 - Educational workflows
-- Platform structure
 
 </td>
 
 <td width="50%" valign="top">
 
-### 02 / E-Learning Platform
+## 02.
 
-<img src="https://img.shields.io/badge/ONLINE_LEARNING-000000?style=flat-square&labelColor=93C5FD&color=000000" />
+### E-Learning Platform
 
-A web-based learning experience designed to make online education and course interaction accessible.
+<img src="https://img.shields.io/badge/ONLINE_EDUCATION-000000?style=flat-square&labelColor=93C5FD" />
 
-**FOCUS AREAS**
+An online learning experience designed to organize courses and provide intuitive student interaction.
 
-- Online learning experience
 - Course-based interfaces
-- User interaction
+- Student experience
+- Content interaction
 
 </td>
 </tr>
@@ -123,33 +109,33 @@ A web-based learning experience designed to make online education and course int
 <tr>
 <td width="50%" valign="top">
 
-### 03 / Home Care Platform
+## 03.
 
-<img src="https://img.shields.io/badge/HEALTHCARE-000000?style=flat-square&labelColor=86EFAC&color=000000" />
+### Home Care Platform
 
-A digital platform supporting home-care services through organized service-related workflows.
+<img src="https://img.shields.io/badge/HEALTHCARE-000000?style=flat-square&labelColor=86EFAC" />
 
-**FOCUS AREAS**
+A digital solution designed to support home-care services through structured interfaces and service workflows.
 
 - Service workflows
 - User-facing interfaces
-- Operational organization
+- Digital service organization
 
 </td>
 
 <td width="50%" valign="top">
 
-### 04 / FitClinic
+## 04.
 
-<img src="https://img.shields.io/badge/CLINIC_MANAGEMENT-000000?style=flat-square&labelColor=FCA5A5&color=000000" />
+### FitClinic
 
-A clinic-oriented application designed around healthcare and fitness-related management workflows.
+<img src="https://img.shields.io/badge/CLINIC_SYSTEM-000000?style=flat-square&labelColor=FCA5A5" />
 
-**FOCUS AREAS**
+A clinic-oriented application focused on organized management workflows and healthcare-related interfaces.
 
-- Clinic-related workflows
+- Clinic workflows
 - Management interfaces
-- Structured user experience
+- User experience
 
 </td>
 </tr>
@@ -157,33 +143,33 @@ A clinic-oriented application designed around healthcare and fitness-related man
 <tr>
 <td width="50%" valign="top">
 
-### 05 / HR Management System
+## 05.
 
-<img src="https://img.shields.io/badge/ENTERPRISE_TOOLS-000000?style=flat-square&labelColor=C4B5FD&color=000000" />
+### HR Management System
 
-An application focused on organizing employee information and supporting human resources operations.
+<img src="https://img.shields.io/badge/ENTERPRISE-000000?style=flat-square&labelColor=C4B5FD" />
 
-**FOCUS AREAS**
+An application built around employee management and organizational HR workflows.
 
 - Employee management
 - HR processes
-- Administrative interfaces
+- Administrative tools
 
 </td>
 
 <td width="50%" valign="top">
 
-### 06 / Job Board Platform
+## 06.
 
-<img src="https://img.shields.io/badge/RECRUITMENT-000000?style=flat-square&labelColor=67E8F9&color=000000" />
+### Job Board Platform
 
-A job platform designed to connect employment opportunities with people looking for their next role.
+<img src="https://img.shields.io/badge/RECRUITMENT-000000?style=flat-square&labelColor=67E8F9" />
 
-**FOCUS AREAS**
+A platform designed to bridge job opportunities and candidates through structured recruitment workflows.
 
 - Job discovery
-- Employment listings
-- Recruitment workflows
+- Recruitment interfaces
+- Listing management
 
 </td>
 </tr>
@@ -191,42 +177,42 @@ A job platform designed to connect employment opportunities with people looking 
 
 <div align="center">
 
-<sub>PROJECT DESCRIPTIONS ARE HIGH-LEVEL SUMMARIES. REPOSITORY LINKS AND TECHNICAL DETAILS CAN BE ADDED WHEN AVAILABLE.</sub>
+<sub>MORE DETAILS AND VISUALS ARE AVAILABLE THROUGH MY PORTFOLIO.</sub>
+
+<br/><br/>
+
+[![VIEW PORTFOLIO](https://img.shields.io/badge/VIEW_FULL_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FACC15)](https://portfolio-lly5.vercel.app/)
 
 </div>
 
 ---
 
-## 04 / PROFESSIONAL EXPERIENCE
+# 05 / EXPERIENCE
 
 <table width="100%">
 <tr>
-<td width="25%" valign="top">
+<td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/2025--NOW-000000?style=for-the-badge&labelColor=FACC15&color=000000" />
+<img src="https://img.shields.io/badge/2025--PRESENT-000000?style=for-the-badge&labelColor=FACC15" />
 
 <br/><br/>
 
-**CAIRO**
-
-<sub>EGYPT</sub>
+**CAIRO, EGYPT**
 
 </td>
 
-<td width="75%" valign="top">
+<td width="70%" valign="top">
 
 ### Angular Developer & UI/UX Designer
 
 **BARMAGLI**
 
-<sub>FEBRUARY 2025 — PRESENT</sub>
+<sub>FEB 2025 — PRESENT</sub>
 
-Building and maintaining frontend experiences with a focus on reusable architecture, performance, and interface quality.
-
-- Developing reusable Angular components and frontend features.
-- Integrating REST APIs and managing application data flows.
-- Improving performance through lazy loading and optimization.
-- Contributing to UI/UX decisions and responsive layouts.
+- Developing Angular applications and reusable frontend components.
+- Integrating REST APIs and managing application data.
+- Improving frontend performance and application structure.
+- Contributing to responsive interfaces and UI/UX decisions.
 
 </td>
 </tr>
@@ -240,32 +226,28 @@ Building and maintaining frontend experiences with a focus on reusable architect
 </tr>
 
 <tr>
-<td width="25%" valign="top">
+<td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/2023--2024-000000?style=for-the-badge&labelColor=D4D4D4&color=000000" />
+<img src="https://img.shields.io/badge/2023--2024-000000?style=for-the-badge&labelColor=D4D4D4" />
 
 <br/><br/>
 
-**SHEBIN EL-KOM**
-
-<sub>EGYPT</sub>
+**SHEBIN EL-KOM, EGYPT**
 
 </td>
 
-<td width="75%" valign="top">
+<td width="70%" valign="top">
 
 ### Angular Developer
 
 **PEAROGRAM**
 
-<sub>FEBRUARY 2023 — APRIL 2024</sub>
+<sub>FEB 2023 — APR 2024</sub>
 
-Worked on modernizing legacy frontend interfaces and developing structured Angular applications.
-
-- Migrated legacy interfaces from HTML, CSS, Bootstrap, and jQuery to Angular and TypeScript.
-- Built reusable components and structured frontend modules.
-- Improved existing interfaces through debugging and optimization.
-- Collaborated using Git, GitHub, and Agile workflows.
+- Migrated legacy interfaces into modern Angular and TypeScript applications.
+- Developed reusable components and modular frontend structures.
+- Worked with HTML, CSS, Bootstrap, jQuery, and Angular.
+- Collaborated through Git, GitHub, and Agile workflows.
 
 </td>
 </tr>
@@ -273,7 +255,7 @@ Worked on modernizing legacy frontend interfaces and developing structured Angul
 
 ---
 
-## 05 / EDUCATION
+# 06 / EDUCATION
 
 <div align="center">
 
@@ -287,7 +269,7 @@ Menoufia University
 
 ---
 
-## 06 / GITHUB ACTIVITY
+# 07 / GITHUB ACTIVITY
 
 <div align="center">
 
@@ -305,18 +287,20 @@ Menoufia University
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FACC15&height=100&section=footer" />
-
-# LET'S BUILD SOMETHING GREAT.
-
-**OPEN TO OPPORTUNITIES, COLLABORATIONS, AND INTERESTING ENGINEERING CHALLENGES.**
-
-<a href="https://my-personal-protfoiio-t45z.vercel.app">PORTFOLIO</a> &nbsp; / &nbsp;
-<a href="https://www.linkedin.com/in/zeyad-sheeha">LINKEDIN</a> &nbsp; / &nbsp;
-<a href="mailto:sheehaph@gmail.com">GET IN TOUCH</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=130&color=FACC15&text=LET'S%20BUILD%20SOMETHING%20GREAT.&fontColor=000000&fontSize=30&animation=fadeIn" />
 
 <br/><br/>
 
-<sub>DESIGNED & BUILT BY ZEYAD SHEEHA</sub>
+**OPEN TO NEW OPPORTUNITIES, COLLABORATIONS, AND CHALLENGING PROJECTS.**
+
+<br/>
+
+[PORTFOLIO](https://portfolio-lly5.vercel.app/) &nbsp; / &nbsp;
+[LINKEDIN](https://www.linkedin.com/in/zeyad-sheeha) &nbsp; / &nbsp;
+[EMAIL](mailto:sheehaph@gmail.com)
+
+<br/><br/>
+
+<sub>DESIGNED WITH PURPOSE / BUILT WITH CODE</sub>
 
 </div>
